@@ -58,6 +58,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 - **[Ledger Enterprise](https://www.ledger.com/enterprise)**  
   Hardware-backed enterprise self-custody infrastructure combining Ledger HSMs with governance, multi-approval workflows, and policy controls for corporate treasuries.
 
+
 ### Additional Notable Hosted Platforms
 - **[Komainu](https://www.komainu.com/)** — Institutional custody with strong RWA/tokenization focus (e.g., BlackRock BUIDL).
 - **[Hex Trust](https://hextrust.com/)** — APAC-licensed institutional custody and digital asset services.
@@ -66,6 +67,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 - **[Cobo](https://www.cobo.com/)** — Multi-model (MPC, custodial, smart-contract) wallet infrastructure.
 - **[Gemini Custody](https://www.gemini.com/custody)** — Regulated multi-sig custody with strong compliance focus.
 - **[Fidelity Digital Assets](https://www.fidelitydigitalassets.com/)** — Traditional finance-backed institutional crypto custody.
+- **[Cregis](https://www.cregis.com/)** — Digital Asset Payment and Custody Infrastructure for Enterprises.
 
 ## 💻 Open-Source GitHub Projects
 
